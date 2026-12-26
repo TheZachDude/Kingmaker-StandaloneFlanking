@@ -1,0 +1,10 @@
+{
+  "Id": "StandaloneFlanking",
+  "DisplayName": "Standalone Flanking",
+  "Author": "TheZachDude",
+  "Version": "1.0.0",
+  "ManagerVersion": "0.25.0",
+  "Requirements": [],
+  "AssemblyName": "StandaloneFlanking.dll",
+  "EntryMethod": "StandaloneFlanking.Main.Load"
+}
